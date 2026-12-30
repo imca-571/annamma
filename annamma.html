@@ -1,0 +1,417 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+
+<title>Happy Birthday Annamma!</title>
+
+<style>
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Georgia, serif;
+    background: #ffe6f0;
+    color: #8b4565;
+    text-align: center;
+}
+
+section {
+    padding: 60px 20px;
+}
+
+.welcome {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    background: linear-gradient(#ffe6f0, #ffd1e3);
+}
+
+h1 {
+    font-size: 42px;
+    color: #d63384;
+}
+
+h2 {
+    color: #d63384;
+    font-size: 30px;
+}
+
+p {
+    font-size: 18px;
+    line-height: 1.8;
+}
+
+button {
+    background: #e75480;
+    color: white;
+    border: none;
+    padding: 15px 30px;
+    border-radius: 25px;
+    font-size: 17px;
+    cursor: pointer;
+    margin: 15px;
+}
+
+button:hover {
+    background: #c92a68;
+}
+
+#surprise {
+    display: none;
+}
+
+.letter {
+    background: white;
+    max-width: 650px;
+    margin: 30px auto;
+    padding: 35px;
+    border-radius: 20px;
+    box-shadow: 0 5px 20px #e9a7c1;
+}
+
+/* FRIENDSHIP TIMELINE */
+
+.timeline {
+    max-width: 650px;
+    margin: 40px auto;
+    position: relative;
+    text-align: left;
+}
+
+.timeline::before {
+    content: '';
+    position: absolute;
+    left: 20px;
+    top: 0;
+    height: 100%;
+    width: 3px;
+    background: #e75480;
+}
+
+.timeline-item {
+    position: relative;
+    margin-bottom: 35px;
+    padding-left: 60px;
+}
+
+.timeline-item::before {
+    content: '♥';
+    position: absolute;
+    left: 7px;
+    top: 5px;
+    width: 28px;
+    height: 28px;
+    background: #e75480;
+    color: white;
+    border-radius: 50%;
+    text-align: center;
+    line-height: 28px;
+}
+
+.timeline-content {
+    background: white;
+    padding: 20px;
+    border-radius: 15px;
+    box-shadow: 0 4px 12px #e9a7c1;
+    transition: 0.3s;
+}
+
+.timeline-content:hover {
+    transform: translateX(8px);
+}
+
+.timeline-content h3 {
+    color: #d63384;
+    margin-top: 0;
+}
+
+.timeline-content p {
+    font-size: 16px;
+}
+
+/* FINAL SECTION */
+
+.final {
+    background: #ffd1e3;
+    padding: 70px 20px;
+}
+
+footer {
+    padding: 20px;
+    background: #e75480;
+    color: white;
+}
+
+.heart {
+    font-size: 25px;
+    animation: beat 1s infinite alternate;
+}
+
+@keyframes beat {
+    from {
+        transform: scale(1);
+    }
+
+    to {
+        transform: scale(1.3);
+    }
+}
+
+</style>
+</head>
+
+<body>
+
+<!-- WELCOME SCREEN -->
+
+<div class="welcome">
+
+    <div class="heart">💗 🌸 💗</div>
+
+    <h1>Happy Birthday, Annamma!</h1>
+
+    <p>A little surprise made with lots of love ♡</p>
+
+    <button onclick="openSurprise()">
+        Open Your Surprise 🎁
+    </button>
+
+</div>
+
+
+<!-- MAIN SURPRISE -->
+
+<div id="surprise">
+
+    <section>
+
+        <h1>To My Favourite Person 💕</h1>
+
+        <p>
+            Today is all about you!
+            You deserve all the happiness
+            in this entire world.
+        </p>
+
+        <div class="heart">🎂 💗 🎀</div>
+
+    </section>
+
+
+    <!-- BIRTHDAY LETTER -->
+
+    <section>
+
+        <h2>A Letter For You 💌</h2>
+
+        <div class="letter">
+
+            <p>My dearest Annamma,</p>
+
+            <p>
+                Happy Birthday to my favourite human!
+
+                Sometimes I wonder how lucky I got to have you in my life. We met back in 11th standard, and little did I know that a person I met during those days would become such a beautiful and important part of my life.
+
+                We've shared so many moments, so many laughs, so many conversations and memories that I'll always carry close to my heart.
+
+                I know our friendship hasn't always been perfect. We fell apart once, and maybe life took us in different directions for a while. But I'm so glad that we found our way back to each other. Because some people are just too special to lose, and you are one of those people to me.
+
+                I want you to know something, and I hope you never forget it.
+
+                You don't have to be strong all the time. You don't have to pretend everything is okay when it isn't. Whenever life gets hard, whenever you feel lost, whenever you need someone to listen or simply sit beside you, please know that you can always come to me.
+
+                I want to be there for you in every situation. Today, tomorrow and in all the years to come. I hope you know that you can find strength in me whenever you need it. I'll always want to see you happy, growing, achieving everything you dream of and becoming the person you want to be.
+
+                Thank you for being you. Thank you for being a part of my life. Thank you for all the memories we've made and all the memories we haven't made yet.
+
+                And if I haven't said it enough, I LOVE YOU SO MUCH.
+
+                You are genuinely one of the best things that has ever happened to me, and I'll forever be grateful that life brought us together.
+
+                Here's to more years of friendship, more stupid conversations, more laughter, more adventures and a lifetime of memories.
+
+                Happy Birthday, Annamma.
+
+                No matter where life takes us, you'll always have me. Always. ♡
+
+                With all my love,
+                Your best friend. 🌷
+            </p>
+
+            <h3>Love you endlessly! 💗</h3>
+
+            <p>Forever your best friend ♡</p>
+
+        </div>
+
+    </section>
+
+
+    <!-- FRIENDSHIP TIMELINE -->
+
+    <section>
+
+        <h2>Our Little Journey Together 💗</h2>
+
+        <p>
+            Every friendship has a story.
+            Here's a little piece of ours...
+        </p>
+
+        <div class="timeline">
+
+            <div class="timeline-item">
+
+                <div class="timeline-content">
+
+                    <h3>🌸 The Beginning - 11th Standard</h3>
+
+                    <p>
+                        Who knew that meeting in 11th standard
+                        would turn into something so special?
+                        That's where our little story began.
+                    </p>
+
+                </div>
+
+            </div>
+
+
+            <div class="timeline-item">
+
+                <div class="timeline-content">
+
+                    <h3>💕 The Beautiful Memories</h3>
+
+                    <p>
+                        All those random conversations,
+                        silly laughs, unforgettable moments
+                        and memories that will always stay
+                        close to my heart.
+                    </p>
+
+                </div>
+
+            </div>
+
+
+            <div class="timeline-item">
+
+                <div class="timeline-content">
+
+                    <h3>🥺 When Things Changed</h3>
+
+                    <p>
+                        There was a time when we weren't
+                        as close as before. Things changed,
+                        and life took us in different directions.
+                        But our story didn't end there.
+                    </p>
+
+                </div>
+
+            </div>
+
+
+            <div class="timeline-item">
+
+                <div class="timeline-content">
+
+                    <h3>❤️ Finding Our Way Back</h3>
+
+                    <p>
+                        Somehow, we found our way back
+                        to each other. And that made me
+                        realise how special our friendship
+                        really is.
+                    </p>
+
+                </div>
+
+            </div>
+
+
+            <div class="timeline-item">
+
+                <div class="timeline-content">
+
+                    <h3>♾️ Today and Forever</h3>
+
+                    <p>
+                        Here we are, still making memories,
+                        still laughing and still annoying
+                        each other.
+
+                        And I hope this friendship lasts
+                        for a lifetime.
+                    </p>
+
+                </div>
+
+            </div>
+
+        </div>
+
+        <h2>Our Story Is Still Being Written... ♡</h2>
+
+    </section>
+
+
+    <!-- FINAL MESSAGE -->
+
+    <section class="final">
+
+        <h1>One Last Thing... 💗</h1>
+
+        <p>
+            Life may change, people may change,
+            and we may travel different paths.
+
+            But I hope we never stop being
+            each other's person.
+
+            I'll be there for your happiest days,
+            your hardest days, your silly moments
+            and everything in between.
+        </p>
+
+        <h2>Once Best Friends, Always Best Friends! ♡</h2>
+
+        <div class="heart">💗 🌷 💗</div>
+
+        <h1>HAPPY BIRTHDAY, ANNA! 🎂</h1>
+
+    </section>
+
+
+    <footer>
+        Made with endless love, just for you ♡
+    </footer>
+
+</div>
+
+
+<script>
+
+function openSurprise() {
+
+    document.getElementById("surprise").style.display = "block";
+
+    window.scrollTo({
+        top: window.innerHeight,
+        behavior: "smooth"
+    });
+
+}
+
+</script>
+
+</body>
+</html>
